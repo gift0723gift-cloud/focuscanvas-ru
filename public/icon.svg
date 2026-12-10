@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <!-- Бархатный тёмный фон -->
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#181724"/>
+      <stop offset="100%" stop-color="#0d0d12"/>
+    </linearGradient>
+
+    <!-- Розово-золотое свечение котика -->
+    <linearGradient id="catGradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="60%" stop-color="#fb7185"/>
+      <stop offset="100%" stop-color="#facc15"/>
+    </linearGradient>
+
+    <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="16" result="blur" />
+      <feComposite in="SourceGraphic" in2="blur" operator="over" />
+    </filter>
+  </defs>
+
+  <!-- Скруглённая подложка иконки -->
+  <rect width="512" height="512" rx="128" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="110" fill="none" stroke="#f472b6" stroke-width="3.5" stroke-opacity="0.3"/>
+
+  <!-- Силуэт котика -->
+  <g filter="url(#softGlow)">
+    <!-- Мордочка с ушками -->
+    <path d="M 160 220 
+             L 172 135 
+             L 235 185 
+             C 248 182, 264 182, 277 185 
+             L 340 135 
+             L 352 220 
+             C 380 258, 380 320, 345 358 
+             C 305 396, 207 396, 167 358 
+             C 132 320, 132 258, 160 220 Z" 
+          fill="none" 
+          stroke="url(#catGradient)" 
+          stroke-width="12" 
+          stroke-linecap="round" 
+          stroke-linejoin="round"/>
+
+    <!-- Внутренние линии ушек -->
+    <path d="M 188 175 L 180 215 L 215 195" fill="none" stroke="#f472b6" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+    <path d="M 324 175 L 332 215 L 297 195" fill="none" stroke="#f472b6" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+
+    <!-- Довольные прищуренные глазки-дуги -->
+    <path d="M 195 265 Q 215 285 235 265" fill="none" stroke="#fce7f3" stroke-width="8" stroke-linecap="round"/>
+    <path d="M 277 265 Q 297 285 317 265" fill="none" stroke="#fce7f3" stroke-width="8" stroke-linecap="round"/>
+
+    <!-- Маленький носик сердечком и ротик -->
+    <path d="M 256 295 L 250 286 Q 256 283 262 286 Z" fill="#f472b6"/>
+    <path d="M 256 295 Q 246 312 236 305" fill="none" stroke="#fce7f3" stroke-width="5" stroke-linecap="round"/>
+    <path d="M 256 295 Q 266 312 276 305" fill="none" stroke="#fce7f3" stroke-width="5" stroke-linecap="round"/>
+
+    <!-- Милые усики -->
+    <line x1="140" y1="275" x2="190" y2="280" stroke="#f472b6" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="135" y1="298" x2="188" y2="295" stroke="#f472b6" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="372" y1="275" x2="322" y2="280" stroke="#f472b6" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+    <line x1="377" y1="298" x2="324" y2="295" stroke="#f472b6" stroke-width="4.5" stroke-linecap="round" opacity="0.7"/>
+
+    <!-- Волшебная звёздочка-искра над ушком -->
+    <path d="M 375 140 Q 375 160 395 160 Q 375 160 375 180 Q 375 160 355 160 Q 375 160 375 140 Z" fill="#facc15" opacity="0.9"/>
+  </g>
+</svg>

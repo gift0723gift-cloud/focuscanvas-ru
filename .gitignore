@@ -1,0 +1,15 @@
+# Зависимости (чтобы не грузить гигабайты библиотек)
+node_modules
+dist
+dist-ssr
+
+# Локальные секреты и ключи (Supabase и Telegram)
+.env
+.env.*
+.env.local
+
+# Системные и временные файлы
+.DS_Store
+*.local
+npm-debug.log*
+yarn-debug.log*

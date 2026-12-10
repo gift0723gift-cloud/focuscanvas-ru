@@ -1,0 +1,40 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@keyframes breathe {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+@keyframes cloudMove {
+  0% { transform: translateX(-30px); }
+  50% { transform: translateX(35px); }
+  100% { transform: translateX(-30px); }
+}
+
+.cloud-anim {
+  animation: cloudMove 10s ease-in-out infinite;
+}
+
+.bg-animated-gradient {
+  background: linear-gradient(-45deg, #09090b, #18181b, #2e1065, #0f172a, #311026);
+  background-size: 400% 400%;
+  animation: breathe 18s ease infinite;
+}
+
+/* ЯРКИЙ, СОЧНЫЙ И ЖИВОЙ ПАСТЕЛЬНЫЙ ГРАДИЕНТ */
+.bg-pastel-gradient {
+  background: linear-gradient(-45deg, #e0f2fe, #bae6fd, #7dd3fc, #38bdf8, #0284c7);
+  background-size: 400% 400%;
+  animation: breathe 12s ease infinite;
+}
+
+.scrollbar-none::-webkit-scrollbar {
+  display: none;
+}
+.scrollbar-none {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
